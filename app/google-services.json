@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "498420888674",
+    "project_id": "myrrss",
+    "storage_bucket": "myrrss.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:498420888674:android:4586aea5a3b86b326dcd3b",
+        "android_client_info": {
+          "package_name": "com.dhpackage.myrrss"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBuLQFzW5CHJYgRVsTrvT7ujsnRaBDiP6M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
